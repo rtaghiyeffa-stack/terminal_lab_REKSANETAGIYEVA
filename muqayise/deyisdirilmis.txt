@@ -1,0 +1,12 @@
+Ad:Reqsane
+Soyad:tagiyeva
+Qrup:5094-a2
+Fakulte:Informasiya ve komputer texnologiyalari fakultesi
+Seher:Xacmaz
+Sevdiim fenn:Emeliyat sistemleri
+Sevdiyim emeliyyat sistemi:Linux
+Hobbi:musiqi dinlemek
+Sevdiyim musiqi:pop-rac
+Arzum:proqramci olmaq
+Dil:Azerbaycan,Engilis
+Tarix: 25.11.2026 

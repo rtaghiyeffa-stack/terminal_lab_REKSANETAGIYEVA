@@ -1,0 +1,1 @@
+Bu taskda echo,expr,nano,mv,cmop,cp emrlerine aid tasklar isledim aralarindaki ferqi analiz eledim.Bu nezeri biliklerimi praktik etdim.
